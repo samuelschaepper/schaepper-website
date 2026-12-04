@@ -9,7 +9,7 @@ const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
       <label>Vorname und Name *<input name="name" maxlength="120" autocomplete="name" required /></label>
       <label>Unternehmen<input name="company" maxlength="120" autocomplete="organization" /></label>
       <label>E-Mail-Adresse *<input name="email" type="email" maxlength="254" autocomplete="email" required /></label>
-      <label>Anliegen *<select name="topic" required><option value="">Bitte auswählen</option><option>IT-Beratung</option><option>Projektmanagement und Transformation</option><option>Management-Assessments</option><option>Interim-Management</option><option>Allgemeine Anfrage</option></select></label>
+      <label>Leistungsbereich *<select name="topic" required><option value="">Bitte auswählen</option><option>IT-Beratung</option><option>Projektmanagement und Transformation</option><option>Management-Assessments</option><option>Interim-Management</option><option>Allgemeine Anfrage</option></select></label>
       <label>Nachricht *<textarea name="message" minlength="10" maxlength="3000" rows="7" required></textarea></label>
       <div class="trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off" /></label></div>
       <div class="cf-turnstile" data-sitekey={siteKey}></div>
